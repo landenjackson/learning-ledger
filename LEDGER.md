@@ -73,3 +73,10 @@ Seeded Dec 25, 2026 from the real campaign record (Sept–Dec 2026). Backfill is
 - **Rule:** match the budget to the metric. Originality and integrity pass the gate; only depth wins the cut. For judged "best X" competitions, plan polish rounds across days — an overnight build is a demo, not a contender.
 - **Artifact:** game live at `landenjackson.github.io/emberwilds` (repo `landenjackson/emberwilds`, commit `efb70c0`), submission `01a2afab-799b-7713-8e28-cd55f5d0e707`, skill `makefun-bounties` (validated bundle/submit flow).
 - **Scope:** judged competitions of any kind; also scoping client work sold as "fast".
+
+### 11. Completeness is a product feature — cherry-picking reads as broken
+- **When:** Dec 27, 2026 — DocSearch (document-search bot) first user test
+- **Incident:** the doc-search bot answered from top-ranked passages. The user's document was a Qualtrics "master file" — survey scaffolding won keyword matches, statistics lines (4 words) were filtered out by a ≥6-word heuristic, the report repeated itself 3×, and the summary LLM only ever saw the top 5 of 66 chunks. Six rounds of "still incomplete." Every individual fix was correct; the pattern was the product answering with a *sample* of the document instead of the *document*.
+- **Rule:** users judge completeness, not effort. Anything user-facing that samples (retrieval, summaries, filters) must be verified programmatically against the full set — every entity present, no silent gaps — before it ships. Never eyeball a sample and call it complete.
+- **Artifact:** `~/projects/nemo-spike/docbot/` — whole-document synthesis (entire index in document order, ~$0.0003/summary), duplicate-chunk collapse, stat-line preservation, multi-message delivery; skill `local-doc-rag`.
+- **Scope:** any RAG/retrieval product, summaries, dashboards, "top N" anything.
