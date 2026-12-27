@@ -66,3 +66,10 @@ Seeded Dec 25, 2026 from the real campaign record (Sept–Dec 2026). Backfill is
 - **Rule:** asset change = version bump across all referencers in the same commit.
 - **Artifact:** site tokens (`v=20261224b` convention).
 - **Scope:** any cached asset behind a CDN.
+
+### 10. In "best X" bounties, the cut is depth, not cleverness
+- **When:** Dec 25–26, 2026 — make.fun "best open world game" ($175, 50 paid places)
+- **Incident:** EMBERWILDS — an original open-world game built from a one-line prompt in one evening (~3,800 lines, 22 modules, touch port, zero console errors), submitted with a transcript-gated proof chain that passed every integrity check at 99.8% authored. Round 3 of 4: score 313,518, rank #1922 of 6,876 — top 28%. The final judges took only the top 200 by dev rating. We weren't close. The judging bought world *content*: weeks of biome/quest/loop depth, not one overnight push, no matter how clean the build or the receipts.
+- **Rule:** match the budget to the metric. Originality and integrity pass the gate; only depth wins the cut. For judged "best X" competitions, plan polish rounds across days — an overnight build is a demo, not a contender.
+- **Artifact:** game live at `landenjackson.github.io/emberwilds` (repo `landenjackson/emberwilds`, commit `efb70c0`), submission `01a2afab-799b-7713-8e28-cd55f5d0e707`, skill `makefun-bounties` (validated bundle/submit flow).
+- **Scope:** judged competitions of any kind; also scoping client work sold as "fast".
